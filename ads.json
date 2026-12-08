@@ -1,0 +1,594 @@
+{
+ "version": 1,
+ "ads": [
+  {
+   "brand": "Morning Mill",
+   "category": "Coffee",
+   "shop": "Grocery",
+   "color": "#FFE3B8",
+   "q": "coffee cup",
+   "img": "",
+   "yield": 0.75,
+   "en": {
+    "headline": "Wake up and smell the roast",
+    "text": "Medium-dark beans, roasted in small batches for a smooth cup.",
+    "offer": "3 bags for 2"
+   },
+   "es": {
+    "headline": "Despierta con aroma a café",
+    "text": "Grano de tueste medio-oscuro en pequeños lotes para una taza suave.",
+    "offer": "3x2 en paquetes"
+   }
+  },
+  {
+   "brand": "Casa Oliva",
+   "category": "Pantry",
+   "shop": "Grocery",
+   "color": "#E8F3B0",
+   "q": "olive oil bottle",
+   "img": "",
+   "yield": 1.1,
+   "en": {
+    "headline": "Liquid gold for your table",
+    "text": "Cold-extracted extra virgin olive oil with a peppery finish.",
+    "offer": "-20% on 1L"
+   },
+   "es": {
+    "headline": "Oro líquido en tu mesa",
+    "text": "Aceite de oliva virgen extra extraído en frío, con final picante.",
+    "offer": "-20% en 1L"
+   }
+  },
+  {
+   "brand": "Honeyfield",
+   "category": "Breakfast",
+   "shop": "Grocery",
+   "color": "#FFEC99",
+   "q": "granola bowl",
+   "img": "",
+   "yield": 0.9,
+   "en": {
+    "headline": "Crunch that starts the day",
+    "text": "Toasted oats, almonds and a drizzle of wildflower honey.",
+    "offer": "Free honey jar"
+   },
+   "es": {
+    "headline": "El crujiente que abre el día",
+    "text": "Avena tostada, almendras y un toque de miel de flores.",
+    "offer": "Tarro de miel gratis"
+   }
+  },
+  {
+   "brand": "Green Basket",
+   "category": "Fresh",
+   "shop": "Grocery",
+   "color": "#CFF2C4",
+   "q": "vegetables market",
+   "img": "",
+   "yield": 1.4,
+   "en": {
+    "headline": "A box of the season",
+    "text": "Fruit and veg picked for the month, packed without plastic.",
+    "offer": "First box half price"
+   },
+   "es": {
+    "headline": "Una caja de temporada",
+    "text": "Fruta y verdura del mes, sin envases de plástico.",
+    "offer": "Primera caja a mitad"
+   }
+  },
+  {
+   "brand": "Old Harbor",
+   "category": "Snacks",
+   "shop": "Grocery",
+   "color": "#FFD6C2",
+   "q": "potato chips",
+   "img": "",
+   "yield": 1.25,
+   "en": {
+    "headline": "Sea-salt crunch",
+    "text": "Kettle-cooked crisps with nothing but potato, oil and salt.",
+    "offer": "6-pack deal"
+   },
+   "es": {
+    "headline": "Crujiente con sal marina",
+    "text": "Patatas fritas artesanas: patata, aceite y sal.",
+    "offer": "Oferta pack de 6"
+   }
+  },
+  {
+   "brand": "Fizz & Fig",
+   "category": "Drinks",
+   "shop": "Grocery",
+   "color": "#FBD3EA",
+   "q": "lemonade glass",
+   "img": "",
+   "yield": 0.6,
+   "en": {
+    "headline": "Bubbles with real fruit",
+    "text": "Sparkling fig and lemon drink with no added sugar.",
+    "offer": "12 cans -15%"
+   },
+   "es": {
+    "headline": "Burbujas con fruta de verdad",
+    "text": "Refresco de higo y limón sin azúcar añadido.",
+    "offer": "12 latas -15%"
+   }
+  },
+  {
+   "brand": "Petal & Dew",
+   "category": "Skincare",
+   "shop": "Beauty",
+   "color": "#FFDDE6",
+   "q": "face cream",
+   "img": "",
+   "yield": 1.6,
+   "en": {
+    "headline": "Soft skin, simple routine",
+    "text": "A light daily moisturiser that sinks in fast.",
+    "offer": "Free mini cleanser"
+   },
+   "es": {
+    "headline": "Piel suave, rutina simple",
+    "text": "Hidratante ligera de absorción rápida.",
+    "offer": "Mini limpiador gratis"
+   }
+  },
+  {
+   "brand": "Sunveil",
+   "category": "Sun care",
+   "shop": "Beauty",
+   "color": "#FFF0B3",
+   "q": "beach umbrella",
+   "img": "",
+   "yield": 0.75,
+   "en": {
+    "headline": "SPF 50, even in winter",
+    "text": "Invisible finish, made for everyday wear.",
+    "offer": "2nd bottle -50%"
+   },
+   "es": {
+    "headline": "SPF 50, también en invierno",
+    "text": "Acabado invisible para el día a día.",
+    "offer": "2ª unidad -50%"
+   }
+  },
+  {
+   "brand": "Velvet Hour",
+   "category": "Fragrance",
+   "shop": "Beauty",
+   "color": "#E9DBFF",
+   "q": "perfume bottle",
+   "img": "",
+   "yield": 1.1,
+   "en": {
+    "headline": "Your evening signature",
+    "text": "Warm amber and orange blossom in a refillable bottle.",
+    "offer": "Gift wrap included"
+   },
+   "es": {
+    "headline": "Tu firma de noche",
+    "text": "Ámbar cálido y azahar en frasco recargable.",
+    "offer": "Envoltorio regalo"
+   }
+  },
+  {
+   "brand": "Aqua Bloom",
+   "category": "Hair care",
+   "shop": "Beauty",
+   "color": "#CDEFFF",
+   "q": "shampoo bottle",
+   "img": "",
+   "yield": 0.9,
+   "en": {
+    "headline": "Hair that moves again",
+    "text": "Shampoo and conditioner duo for dry ends.",
+    "offer": "Duo for $13.99"
+   },
+   "es": {
+    "headline": "Un pelo con movimiento",
+    "text": "Dúo de champú y acondicionador para puntas secas.",
+    "offer": "Dúo por $13.99"
+   }
+  },
+  {
+   "brand": "Hearthly",
+   "category": "Kitchen",
+   "shop": "Home & Garden",
+   "color": "#FFE0CC",
+   "q": "frying pan",
+   "img": "",
+   "yield": 1.4,
+   "en": {
+    "headline": "Eggs that just slide",
+    "text": "A non-stick pan that works on every hob.",
+    "offer": "-25% this week"
+   },
+   "es": {
+    "headline": "Huevos que se deslizan",
+    "text": "Sartén antiadherente apta para todas las cocinas.",
+    "offer": "-25% esta semana"
+   }
+  },
+  {
+   "brand": "Brightnest",
+   "category": "Cleaning",
+   "shop": "Home & Garden",
+   "color": "#D4F5F0",
+   "q": "vacuum cleaner",
+   "img": "",
+   "yield": 1.25,
+   "en": {
+    "headline": "Cordless, fuss-free floors",
+    "text": "Up to 40 minutes of cleaning on one charge.",
+    "offer": "Extra brush free"
+   },
+   "es": {
+    "headline": "Suelos limpios sin cables",
+    "text": "Hasta 40 minutos de limpieza por carga.",
+    "offer": "Cepillo extra gratis"
+   }
+  },
+  {
+   "brand": "Maison Clair",
+   "category": "Bedroom",
+   "shop": "Home & Garden",
+   "color": "#E4E8FF",
+   "q": "bedroom bed",
+   "img": "",
+   "yield": 0.6,
+   "en": {
+    "headline": "Hotel sleep at home",
+    "text": "Breathable cotton bedding in soft colours.",
+    "offer": "Pillowcases free"
+   },
+   "es": {
+    "headline": "Dormir como en un hotel",
+    "text": "Ropa de cama de algodón transpirable en tonos suaves.",
+    "offer": "Fundas de regalo"
+   }
+  },
+  {
+   "brand": "Patio Lane",
+   "category": "Garden",
+   "shop": "Home & Garden",
+   "color": "#D9F2B4",
+   "q": "flower pot",
+   "img": "",
+   "yield": 1.6,
+   "en": {
+    "headline": "Make the balcony bloom",
+    "text": "Pots, tools and seeds for small spaces.",
+    "offer": "Bundle -30%"
+   },
+   "es": {
+    "headline": "Que florezca tu balcón",
+    "text": "Macetas, herramientas y semillas para espacios pequeños.",
+    "offer": "Pack -30%"
+   }
+  },
+  {
+   "brand": "Cozyline",
+   "category": "Living room",
+   "shop": "Home & Garden",
+   "color": "#F8E1C8",
+   "q": "living room sofa",
+   "img": "",
+   "yield": 0.75,
+   "en": {
+    "headline": "Blanket season is here",
+    "text": "Thick, washable throws for film nights.",
+    "offer": "2 for $39"
+   },
+   "es": {
+    "headline": "Llega la temporada de manta",
+    "text": "Mantas gruesas y lavables para noches de cine.",
+    "offer": "2 por $39"
+   }
+  },
+  {
+   "brand": "Soundhaus",
+   "category": "Audio",
+   "shop": "Electronics",
+   "color": "#D6E4FF",
+   "q": "headphones",
+   "img": "",
+   "yield": 1.1,
+   "en": {
+    "headline": "Hear the whole song",
+    "text": "Over-ear headphones with up to 30 hours of battery.",
+    "offer": "Save $15"
+   },
+   "es": {
+    "headline": "Escucha la canción entera",
+    "text": "Auriculares con hasta 30 horas de batería.",
+    "offer": "Ahorra $15"
+   }
+  },
+  {
+   "brand": "Voltano",
+   "category": "Charging",
+   "shop": "Electronics",
+   "color": "#FFF3A8",
+   "q": "power bank",
+   "img": "",
+   "yield": 0.9,
+   "en": {
+    "headline": "Never at 3% again",
+    "text": "Pocket power bank with USB-C fast charging.",
+    "offer": "Cable included"
+   },
+   "es": {
+    "headline": "Nunca más al 3%",
+    "text": "Batería de bolsillo con carga rápida USB-C.",
+    "offer": "Cable incluido"
+   }
+  },
+  {
+   "brand": "Lumio",
+   "category": "Wearables",
+   "shop": "Electronics",
+   "color": "#D8F8E4",
+   "q": "smartwatch",
+   "img": "",
+   "yield": 1.4,
+   "en": {
+    "headline": "Your day on your wrist",
+    "text": "Steps, sleep and messages at a glance.",
+    "offer": "Free extra strap"
+   },
+   "es": {
+    "headline": "Tu día en la muñeca",
+    "text": "Pasos, sueño y mensajes de un vistazo.",
+    "offer": "Correa extra gratis"
+   }
+  },
+  {
+   "brand": "Pixelway",
+   "category": "Tablets",
+   "shop": "Electronics",
+   "color": "#E7E0FF",
+   "q": "tablet computer",
+   "img": "",
+   "yield": 1.25,
+   "en": {
+    "headline": "Big screen, small bag",
+    "text": "A 10-inch tablet for study and series.",
+    "offer": "Case for $1"
+   },
+   "es": {
+    "headline": "Pantalla grande, bolso pequeño",
+    "text": "Tablet de 10 pulgadas para estudiar y ver series.",
+    "offer": "Funda por $1"
+   }
+  },
+  {
+   "brand": "Common Thread",
+   "category": "Basics",
+   "shop": "Fashion",
+   "color": "#FFE6D5",
+   "q": "t-shirt",
+   "img": "",
+   "yield": 0.6,
+   "en": {
+    "headline": "The tee you reach for",
+    "text": "Heavy cotton that keeps its shape.",
+    "offer": "3 for $33"
+   },
+   "es": {
+    "headline": "La camiseta de siempre",
+    "text": "Algodón grueso que no pierde la forma.",
+    "offer": "3 por $33"
+   }
+  },
+  {
+   "brand": "North Pier",
+   "category": "Outerwear",
+   "shop": "Fashion",
+   "color": "#CFEAF6",
+   "q": "raincoat",
+   "img": "",
+   "yield": 1.6,
+   "en": {
+    "headline": "Rain? Fine by me",
+    "text": "A packable waterproof jacket with taped seams.",
+    "offer": "-20% outerwear"
+   },
+   "es": {
+    "headline": "¿Lluvia? Sin problema",
+    "text": "Chaqueta impermeable plegable con costuras selladas.",
+    "offer": "-20% en abrigo"
+   }
+  },
+  {
+   "brand": "Daybreak",
+   "category": "Footwear",
+   "shop": "Fashion",
+   "color": "#FFD9D2",
+   "q": "sneakers",
+   "img": "",
+   "yield": 0.75,
+   "en": {
+    "headline": "Walk all day",
+    "text": "Cushioned everyday sneakers in five colours.",
+    "offer": "Free socks"
+   },
+   "es": {
+    "headline": "Camina todo el día",
+    "text": "Zapatillas acolchadas en cinco colores.",
+    "offer": "Calcetines gratis"
+   }
+  },
+  {
+   "brand": "Solera",
+   "category": "Accessories",
+   "shop": "Fashion",
+   "color": "#FFEFC2",
+   "q": "sunglasses",
+   "img": "",
+   "yield": 1.1,
+   "en": {
+    "headline": "Winter sun, sorted",
+    "text": "Polarised sunglasses with a hard case.",
+    "offer": "2nd pair -40%"
+   },
+   "es": {
+    "headline": "Sol de invierno resuelto",
+    "text": "Gafas polarizadas con estuche rígido.",
+    "offer": "2º par -40%"
+   }
+  },
+  {
+   "brand": "Brickyard",
+   "category": "Building",
+   "shop": "Toys & Games",
+   "color": "#FFE27A",
+   "q": "toy building blocks",
+   "img": "",
+   "yield": 0.9,
+   "en": {
+    "headline": "500 pieces, endless towns",
+    "text": "Compatible blocks in bright colours.",
+    "offer": "Holiday -25%"
+   },
+   "es": {
+    "headline": "500 piezas, mil ciudades",
+    "text": "Bloques compatibles de colores vivos.",
+    "offer": "Navidad -25%"
+   }
+  },
+  {
+   "brand": "Funfair",
+   "category": "Game night",
+   "shop": "Toys & Games",
+   "color": "#FFCFE3",
+   "q": "board game",
+   "img": "",
+   "yield": 1.4,
+   "en": {
+    "headline": "Put the phones down",
+    "text": "Quick family board games for two to six players.",
+    "offer": "Buy 2 get cards"
+   },
+   "es": {
+    "headline": "Deja el móvil",
+    "text": "Juegos de mesa rápidos para 2 a 6 jugadores.",
+    "offer": "2 juegos y cartas"
+   }
+  },
+  {
+   "brand": "Puzzlewood",
+   "category": "Puzzles",
+   "shop": "Toys & Games",
+   "color": "#DDF0C8",
+   "q": "jigsaw puzzle",
+   "img": "",
+   "yield": 1.25,
+   "en": {
+    "headline": "One more piece",
+    "text": "1000-piece puzzles with sturdy matte finish.",
+    "offer": "3 for 2"
+   },
+   "es": {
+    "headline": "Una pieza más",
+    "text": "Puzles de 1000 piezas con acabado mate.",
+    "offer": "3x2"
+   }
+  },
+  {
+   "brand": "Inkwell",
+   "category": "Stationery",
+   "shop": "Art & Stationery",
+   "color": "#DCE9FF",
+   "q": "notebook pen",
+   "img": "",
+   "yield": 0.6,
+   "en": {
+    "headline": "Plan a good 2027",
+    "text": "Notebooks and planners with paper that takes ink.",
+    "offer": "Pens included"
+   },
+   "es": {
+    "headline": "Planifica un buen 2027",
+    "text": "Cuadernos y agendas con papel que aguanta la tinta.",
+    "offer": "Bolígrafos incluidos"
+   }
+  },
+  {
+   "brand": "Brushmark",
+   "category": "Art supplies",
+   "shop": "Art & Stationery",
+   "color": "#F6D9FF",
+   "q": "watercolor paints",
+   "img": "",
+   "yield": 1.6,
+   "en": {
+    "headline": "Paint something Sunday",
+    "text": "Watercolours, brushes and paper in one box.",
+    "offer": "Starter box -20%"
+   },
+   "es": {
+    "headline": "Pinta este domingo",
+    "text": "Acuarelas, pinceles y papel en una caja.",
+    "offer": "Kit -20%"
+   }
+  },
+  {
+   "brand": "Page & Pour",
+   "category": "Books",
+   "shop": "Books",
+   "color": "#FBE7C6",
+   "q": "reading book",
+   "img": "",
+   "yield": 0.75,
+   "en": {
+    "headline": "A new chapter tonight",
+    "text": "Classics and bestsellers in paperback and hardcover.",
+    "offer": "3 paperbacks -15%"
+   },
+   "es": {
+    "headline": "Un capítulo nuevo esta noche",
+    "text": "Clásicos y superventas en bolsillo y tapa dura.",
+    "offer": "3 libros -15%"
+   }
+  },
+  {
+   "brand": "Reel Night",
+   "category": "Movies",
+   "shop": "Movies",
+   "color": "#FFD1C9",
+   "q": "popcorn",
+   "img": "",
+   "yield": 1.1,
+   "en": {
+    "headline": "Film night at home",
+    "text": "Favourites on Blu-ray and DVD, popcorn optional.",
+    "offer": "2 discs -20%"
+   },
+   "es": {
+    "headline": "Noche de cine en casa",
+    "text": "Tus favoritas en Blu-ray y DVD.",
+    "offer": "2 discos -20%"
+   }
+  },
+  {
+   "brand": "Spin Corner",
+   "category": "Music",
+   "shop": "Music",
+   "color": "#D5F0FF",
+   "q": "vinyl record player",
+   "img": "",
+   "yield": 0.9,
+   "en": {
+    "headline": "Drop the needle",
+    "text": "Landmark albums on vinyl and CD.",
+    "offer": "Free sleeve set"
+   },
+   "es": {
+    "headline": "Pon la aguja",
+    "text": "Álbumes míticos en vinilo y CD.",
+    "offer": "Fundas gratis"
+   }
+  }
+ ]
+}
