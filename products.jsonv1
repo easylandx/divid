@@ -1,0 +1,1015 @@
+{
+ "version": 4,
+ "products": [
+  {
+   "b": "SEED-COMPUTE",
+   "n": "Spatial Audio Headphones, Batch 01",
+   "c": "Seed Hardware",
+   "p": 88.99,
+   "q": "over-ear headphones",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GRANT-AUDIO",
+   "n": "E-Ink Pocket Reader, First Run",
+   "c": "Seed Hardware",
+   "p": 73.99,
+   "q": "e-reader",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ALPHA-UNIT",
+   "n": "Modular Mechanical Macropad",
+   "c": "Seed Hardware",
+   "p": 58.99,
+   "q": "mechanical keyboard",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PATRON-TECH",
+   "n": "GaN Travel Charger 100W",
+   "c": "Seed Hardware",
+   "p": 23.99,
+   "q": "usb charger",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "BENCHMARK-01",
+   "n": "Desk Ambient Light Bar",
+   "c": "Seed Hardware",
+   "p": 38.99,
+   "q": "led light bar",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "SEED-COMPUTE",
+   "n": "Wireless Tester Earbuds, Alpha",
+   "c": "Seed Hardware",
+   "p": 44.99,
+   "q": "wireless earbuds",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GRANT-AUDIO",
+   "n": "Pocket Mini Projector, Seed Unit",
+   "c": "Seed Hardware",
+   "p": 128.99,
+   "q": "pocket projector",
+   "o": "s",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ALPHA-UNIT",
+   "n": "Aluminium Laptop Stand, Prototype",
+   "c": "Seed Hardware",
+   "p": 31.99,
+   "q": "laptop stand",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "REEL-ENDOWMENT",
+   "n": "Restored 35mm Arthouse Screening",
+   "c": "Patron Cinema",
+   "p": 11.99,
+   "q": "film projector",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PATRON-CINEMA",
+   "n": "Experimental Sci-Fi Shorts Programme",
+   "c": "Patron Cinema",
+   "p": 8.99,
+   "q": "film reel",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FRAME-DIVIDEND",
+   "n": "Architectural Documentary, Director’s Cut",
+   "c": "Patron Cinema",
+   "p": 7.99,
+   "q": "brutalist architecture",
+   "o": "a",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "KINO-GRANT",
+   "n": "Festival Premiere Pass",
+   "c": "Patron Cinema",
+   "p": 14.99,
+   "q": "cinema auditorium",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ATELIER-FILM",
+   "n": "Silent Film Restoration Night",
+   "c": "Patron Cinema",
+   "p": 9.99,
+   "q": "movie camera vintage",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "REEL-ENDOWMENT",
+   "n": "Noir Retrospective Screening",
+   "c": "Patron Cinema",
+   "p": 10.99,
+   "q": "cinema seats",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PATRON-CINEMA",
+   "n": "Animated Shorts Showcase",
+   "c": "Patron Cinema",
+   "p": 6.99,
+   "q": "film strip",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FRAME-DIVIDEND",
+   "n": "Cinematographer Masterclass Screening",
+   "c": "Patron Cinema",
+   "p": 13.99,
+   "q": "film camera",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "SONIC-TRUST",
+   "n": "Ambient Synth LP, Limited Run",
+   "c": "Royalty Vinyl",
+   "p": 27.99,
+   "q": "vinyl record",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "MASTER-YIELD",
+   "n": "Jazz Quartet Master Recording",
+   "c": "Royalty Vinyl",
+   "p": 33.99,
+   "q": "jazz saxophone",
+   "o": "a",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "WAX-GRANT",
+   "n": "Field-Recording Soundscapes LP",
+   "c": "Royalty Vinyl",
+   "p": 25.99,
+   "q": "vinyl turntable",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "EAR-DIVIDEND",
+   "n": "Lossless Studio Album Download",
+   "c": "Royalty Vinyl",
+   "p": 8.99,
+   "q": "mixing console",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PRESSING-04",
+   "n": "Modular Synth Sessions LP",
+   "c": "Royalty Vinyl",
+   "p": 29.99,
+   "q": "modular synthesizer",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "SONIC-TRUST",
+   "n": "Chamber Strings, Master Tape",
+   "c": "Royalty Vinyl",
+   "p": 31.99,
+   "q": "cello",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "MASTER-YIELD",
+   "n": "Piano Nocturnes, 180g Pressing",
+   "c": "Royalty Vinyl",
+   "p": 28.99,
+   "q": "grand piano",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "WAX-GRANT",
+   "n": "Drum Machine Dub LP",
+   "c": "Royalty Vinyl",
+   "p": 26.99,
+   "q": "drum machine",
+   "o": "a",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ENDOW-PRESS",
+   "n": "Longevity Monograph, Hardcover",
+   "c": "Funded Books",
+   "p": 41.99,
+   "q": "old books library",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "ls"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FOLIO-GRANT",
+   "n": "Clean-Energy Engineering Handbook",
+   "c": "Funded Books",
+   "p": 47.99,
+   "q": "wind turbine",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "OPEN-MIND",
+   "n": "Cognitive Psychology Reader",
+   "c": "Funded Books",
+   "p": 35.99,
+   "q": "brain anatomy diagram",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "SCHOLAR-YIELD",
+   "n": "Urbanism and the Public Square",
+   "c": "Funded Books",
+   "p": 37.99,
+   "q": "city plaza aerial",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CIVIC-BOOK",
+   "n": "Archival Diagrams Atlas",
+   "c": "Funded Books",
+   "p": 43.99,
+   "q": "old map atlas",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ENDOW-PRESS",
+   "n": "Swiss Graphic Design Essays",
+   "c": "Funded Books",
+   "p": 34.99,
+   "q": "swiss poster",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FOLIO-GRANT",
+   "n": "Open Science Research Edition",
+   "c": "Funded Books",
+   "p": 39.99,
+   "q": "laboratory microscope",
+   "o": "s",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "OPEN-MIND",
+   "n": "Civic Architecture Monograph",
+   "c": "Funded Books",
+   "p": 45.99,
+   "q": "concrete building",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "NO-AD-GOODS",
+   "n": "Single-Origin Coffee Bag, 250g",
+   "c": "Zero-Ad Goods",
+   "p": 15.99,
+   "q": "coffee beans",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "ls"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "DIRECT-POOL",
+   "n": "Cold-Pressed Olive Oil Tin",
+   "c": "Zero-Ad Goods",
+   "p": 20.99,
+   "q": "olive oil bottle",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "MAKER-BOUNTY",
+   "n": "Botanical Soap Trio",
+   "c": "Zero-Ad Goods",
+   "p": 13.99,
+   "q": "handmade soap",
+   "o": "s",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "HONEST-CART",
+   "n": "Merino Socks, Two Pair",
+   "c": "Zero-Ad Goods",
+   "p": 21.99,
+   "q": "wool socks",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "ZERO-CAC",
+   "n": "Refillable Fountain Pen",
+   "c": "Zero-Ad Goods",
+   "p": 37.99,
+   "q": "fountain pen",
+   "o": "s",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "NO-AD-GOODS",
+   "n": "Wild Honey Jar, Small Batch",
+   "c": "Zero-Ad Goods",
+   "p": 12.99,
+   "q": "honey jar",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "DIRECT-POOL",
+   "n": "Linen Tea Towel Set",
+   "c": "Zero-Ad Goods",
+   "p": 18.99,
+   "q": "linen fabric",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "MAKER-BOUNTY",
+   "n": "Sea Salt Flakes Tin",
+   "c": "Zero-Ad Goods",
+   "p": 10.99,
+   "q": "sea salt",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "COMPUTE-FUND",
+   "n": "Colour-Calibrated Portable Monitor",
+   "c": "Creative Tools",
+   "p": 148.99,
+   "q": "computer monitor",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GPU-PATRON",
+   "n": "Tactile Rotary Editing Controller",
+   "c": "Creative Tools",
+   "p": 78.99,
+   "q": "audio mixer knobs",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "RENDER-GRANT",
+   "n": "Camera Colour Checker Card",
+   "c": "Creative Tools",
+   "p": 28.99,
+   "q": "color checker",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PIXEL-BOUNTY",
+   "n": "Stylus Drawing Tablet",
+   "c": "Creative Tools",
+   "p": 98.99,
+   "q": "graphics tablet",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "NODE-LAB",
+   "n": "Calibration Sensor Puck",
+   "c": "Creative Tools",
+   "p": 68.99,
+   "q": "colorimeter",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "COMPUTE-FUND",
+   "n": "Studio Slate Grid Desk Mat",
+   "c": "Creative Tools",
+   "p": 24.99,
+   "q": "desk mat",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GPU-PATRON",
+   "n": "Creator Capture Card",
+   "c": "Creative Tools",
+   "p": 58.99,
+   "q": "video capture",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "RENDER-GRANT",
+   "n": "Pro Colour Reference Chart",
+   "c": "Creative Tools",
+   "p": 17.99,
+   "q": "colour wheel",
+   "o": "l",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CLIMATE-POOL",
+   "n": "Balcony Solar Micro-Inverter",
+   "c": "Impact Drops",
+   "p": 118.99,
+   "q": "solar panel",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "le"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GRID-DIVIDEND",
+   "n": "Indoor Air-Quality Monitor",
+   "c": "Impact Drops",
+   "p": 53.99,
+   "q": "air quality sensor",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CLEAN-GRANT",
+   "n": "Steel Water Filtration Pitcher",
+   "c": "Impact Drops",
+   "p": 35.99,
+   "q": "water pitcher",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "SOLAR-YIELD",
+   "n": "Heirloom Seed Kit, 12 Varieties",
+   "c": "Impact Drops",
+   "p": 17.99,
+   "q": "seed packets",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "BIOME-FUND",
+   "n": "Smart Energy Plug Meter",
+   "c": "Impact Drops",
+   "p": 21.99,
+   "q": "electricity meter",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CLIMATE-POOL",
+   "n": "Compost Bin, Indoor",
+   "c": "Impact Drops",
+   "p": 27.99,
+   "q": "compost bin",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "GRID-DIVIDEND",
+   "n": "Rain Barrel Starter Kit",
+   "c": "Impact Drops",
+   "p": 43.99,
+   "q": "rain barrel",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CLEAN-GRANT",
+   "n": "Wind Anemometer, Pocket",
+   "c": "Impact Drops",
+   "p": 30.99,
+   "q": "anemometer",
+   "o": "t",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PROOF-OF-HUMAN",
+   "n": "10-Minute Product Test Contract",
+   "c": "Attention Exchange",
+   "p": 4.99,
+   "q": "product testing",
+   "o": "l",
+   "w": 0.4,
+   "tg": [
+    "vl"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FOCUS-MINT",
+   "n": "UX Audit Contract, 10 min",
+   "c": "Attention Exchange",
+   "p": 5.99,
+   "q": "computer screen",
+   "o": "s",
+   "w": 0.4,
+   "tg": [
+    "ct"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CRITIQUE-POOL",
+   "n": "Blind Taste Test Contract",
+   "c": "Attention Exchange",
+   "p": 3.99,
+   "q": "coffee tasting",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "HUMAN-SIGNAL",
+   "n": "60-Second Micro-Review Card",
+   "c": "Attention Exchange",
+   "p": 1.0,
+   "q": "notebook pen",
+   "o": "t",
+   "w": 0.4,
+   "tg": [
+    "ls"
+   ],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "VAULT-PAY",
+   "n": "Packaging Feedback Contract",
+   "c": "Attention Exchange",
+   "p": 4.99,
+   "q": "cardboard box",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "PROOF-OF-HUMAN",
+   "n": "Sound Quality Listening Contract",
+   "c": "Attention Exchange",
+   "p": 3.99,
+   "q": "headphones",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "FOCUS-MINT",
+   "n": "Poster Design Critique Contract",
+   "c": "Attention Exchange",
+   "p": 2.99,
+   "q": "poster wall",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  },
+  {
+   "b": "CRITIQUE-POOL",
+   "n": "Accessibility Check Contract",
+   "c": "Attention Exchange",
+   "p": 5.99,
+   "q": "keyboard hands",
+   "o": "s",
+   "w": 0.4,
+   "tg": [],
+   "d": [
+    "Funding shown in the Subsidy Split Bar",
+    "Earn store credit with verified attention",
+    "Open ledger, transparent provenance"
+   ]
+  }
+ ]
+}
