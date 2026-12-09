@@ -260,10 +260,10 @@ async function loadCatalog(){let j=null;try{const r=await fetch('products.json?v
  {const mp={};S.extra.forEach(p=>{if(p.id<100000){const n=Math.max(99999,...S.extra.map(x=>x.id))+1;mp[p.id]=n;p.id=n}});if(Object.keys(mp).length){const c={};Object.entries(S.cart).forEach(([k,v])=>c[mp[k]??k]=v);S.cart=c;S.orders.forEach(o=>o.items=o.items.map(([i,q])=>[mp[i]??i,q]));S.viewed=(S.viewed||[]).map(i=>mp[i]??i);put('dv1',S)}}
  return true}
 /* Persistencia: localStorage + copia de respaldo en window.name (sobrevive a recargas aunque el navegador/iframe bloquee el almacenamiento) */
-const WN=(()=>{try{const o=JSON.parse(window.name);return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch(e){return{}}})(),MIRROR={ku1:1,'dv-lang':1};
+const WN=(()=>{try{const o=JSON.parse(window.name);return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch(e){return{}}})(),MIRROR={ku1:1,'dv-lang':1,'dv-vault':1};
 const load=(k,d)=>{let r=null;try{r=localStorage.getItem(k)}catch(e){}if(r==null&&MIRROR[k]&&WN[k]!=null)r=WN[k];try{return JSON.parse(r)||d}catch(e){return d}},
 put=(k,v)=>{const s=JSON.stringify(v);if(MIRROR[k]){WN[k]=s;try{window.name=JSON.stringify(WN)}catch(e){}}
- try{localStorage.setItem(k,s)}catch(e){try{['dv-img','dv-chat','dv-cat'].forEach(x=>{if(x!=k)localStorage.removeItem(x)});localStorage.setItem(k,s)}catch(e2){}}};
+ try{localStorage.setItem(k,s)}catch(e){try{['dv-img','dv-media','dv-ads','dv-seen','dv-chat','dv-cat'].forEach(x=>{if(x!=k)localStorage.removeItem(x)});localStorage.setItem(k,s)}catch(e2){}}};
 addEventListener('pagehide',()=>{try{put('dv1',S)}catch(e){}});
 const now=Date.now(),day=864e5;
 let S=load('dv1',{cart:{},ai:0,pi:0,extra:[],rvs:{},addrs:[{n:'Alex Imaginary',s:'42 Unicorn Lane, Apt 9',c:'Dreamville, 00001, Fantasia'},{n:'Sam Sprinkles',s:'7 Rainbow Road',c:'Cloud City, 12345, Fantasia'}],
@@ -534,7 +534,6 @@ const EARN=p=>EARNC[p.c]||2,SUBP=p=>70+(p.id*11)%26;
 function split(p){const s=SUBP(p),a=Math.round(s*.65);return[[p.o||'l',a],['x',s-a],['u',100-s]]}
 function scl(p){const sp=split(p),nm=k=>k=='x'?T('R&D bounty'):k=='u'?T('You'):T(POOL[k]),col=k=>k=='x'?'#9BE3C4':k=='u'?'#E2E8F0':PCOL[k];
  return `<div class="pill"><div class="sp">${sp.map(([k,v])=>`<i style="width:${v}%;background:${col(k)}"></i>`).join('')}</div><small>${sp.map(([k,v])=>v+'% '+nm(k)).join(' • ')}</small></div><div class="scl"><span class="sc">${T(HK[p.c]||'Verified human signal')}</span><span class="e">+${money(EARN(p))}</span><button type="button" class="snd" aria-label="${T('Play product sound')}" onclick="event.stopPropagation();beep(find(${p.id}))">${SPK}</button></div>`}
-MIRROR.dv1=1;
 function stats(){S.life=S.life||{earned:+(S.bal||0)};const e=$('#stats');if(!e)return;const c=(l,v,k='')=>`<span class="sc2 ${k}"><small>${T(l)}</small><b>${v}</b></span>`;e.innerHTML=c('LIFETIME EARNED','+'+money(S.life.earned),'big')+c('BALANCE','+'+money(S.bal||0))+c('ORDERS',S.orders.length)+c('PRODUCTS',ALL().length+(S.extra.length?` <small>(${S.extra.length} ${T('AI-added')})</small>`:''));e.onclick=()=>go('orders')}
 function earnH(){const L=S.led||[],P={},SP={};L.forEach(x=>{if(x.src=='spon'){const o=SP[x.w]=SP[x.w]||{n:x.w,a:0,k:0};o.a+=x.a;o.k++}else{const o=P[x.id]=P[x.id]||{id:x.id,a:0,k:0};o.a+=x.a;o.k++}});
  const pr=Object.values(P).sort((a,b)=>b.a-a.a),sp=Object.values(SP).sort((a,b)=>b.a-a.a),sum=a=>+a.reduce((t,x)=>t+x.a,0).toFixed(2),tp=sum(pr),ts=sum(sp),life=S.life?S.life.earned:0,old=Math.max(0,+(life-tp-ts).toFixed(2)),r=(a,b,c='')=>`<div class="er ${c}"><span>${a}</span><b>${b}</b></div>`;
@@ -682,5 +681,62 @@ const _open=openP;openP=function(id){stopAudio();_open(id);const p=find(id);if(p
 const _close=closeP;closeP=function(){stopAudio();document.querySelector('#mod .mpanel')?.remove();_close()};
 const _go=go;go=function(v){stopAudio();_go(v)};
 for(const [l,t,x] of [['en','Covers, trailers and music','Photos and book covers come from Wikimedia and Open Library, film trailers from Internet Archive and 30-second music previews from iTunes.'],['es','Portadas, tráilers y música','Las fotos y portadas vienen de Wikimedia y Open Library, los tráilers de Internet Archive y las muestras de 30 segundos de iTunes.']]){const s=HELP[l].s;s[s.length-1]={t,p:[x]}}
+})();
+</script>
+<script>
+/* ---- Persistence vault: session earned, lifetime earned and permanent order history ----
+   Lives in its own small key (dv-vault) so it survives even when the big state is evicted or reset. */
+(()=>{
+const VK='dv-vault',GAP=30*6e4,HMAX=500;
+Object.assign(ES,{'SESSION EARNED':'GANADO EN LA SESIÓN','Sessions':'Sesiones','This session':'Esta sesión','Order history (saved permanently)':'Historial de pedidos (guardado)','Export backup':'Exportar copia','Import backup':'Importar copia','Backup restored':'Copia restaurada','Invalid backup file':'Archivo de copia no válido','Total paid':'Total pagado','Total earned':'Total ganado','No orders yet.':'Aún no hay pedidos.'});
+let V=load(VK,null)||{};
+V.life=+V.life||0;V.hist=Array.isArray(V.hist)?V.hist:[];V.sess=Array.isArray(V.sess)?V.sess:[];
+S.life=S.life||{earned:+(S.bal||0)};
+if(V.life>S.life.earned)S.life.earned=V.life;
+if(S.bal==null&&V.bal!=null)S.bal=+V.bal||0;
+if(!S.by&&V.by)S.by=V.by;
+if(!(S.led||[]).length&&(V.led||[]).length)S.led=V.led.slice();
+const roll=()=>{if(V.cur&&(V.cur.earned||V.cur.orders)){V.sess.unshift(V.cur);V.sess=V.sess.slice(0,60)}const t=Date.now();V.cur={id:t,t0:t,t1:t,earned:0,orders:0}};
+const chk=()=>{const n=Date.now();if(!V.cur||n-V.cur.t1>=GAP)roll();V.cur.t1=n};
+chk();
+const uni=(a,b)=>{(b||[]).forEach(x=>{if(!a.some(y=>y.id==x.id))a.push(x)});return a};
+function merge(o){if(!o)return;if(+o.life>S.life.earned)S.life.earned=+o.life;uni(V.hist,o.hist).sort((a,b)=>b.t-a.t);V.hist=V.hist.slice(0,HMAX);uni(V.sess,o.sess).sort((a,b)=>b.t0-a.t0);V.sess=V.sess.slice(0,60);
+ if(o.cur&&o.cur.id==V.cur.id){V.cur.earned=Math.max(V.cur.earned,+o.cur.earned||0);V.cur.orders=Math.max(V.cur.orders,+o.cur.orders||0)}}
+function save(){try{merge(load(VK,null));V.life=S.life.earned;V.bal=S.bal||0;V.by=S.by||{};V.led=(S.led||[]).slice(-200);V.t=Date.now();put(VK,V)}catch(e){}}
+function snap(o){if(!o||V.hist.some(h=>h.id==o.id))return;const rc=o.rc||{};
+ V.hist.unshift({id:o.id,t:o.t,a:o.a,pay:o.pay,tot:+o.tot||0,net:rc.net!=null?+rc.net:(+o.tot||0),sub:+rc.sub||0,disc:+rc.disc||0,earn:+((+rc.div||0)+(+rc.spon||0)).toFixed(2),sur:+rc.surplus||0,
+  items:o.items.map(([i,q])=>{const p=find(i);return p?{b:p.b,n:p.n,c:p.c,p:p.p,q:+q}:null}).filter(Boolean)});
+ V.hist.sort((a,b)=>b.t-a.t);V.hist=V.hist.slice(0,HMAX)}
+
+/* every earning also counts toward the session total */
+const _earn=earn;earn=function(a,src,why,id){chk();V.cur.earned=+(V.cur.earned+a).toFixed(2);_earn(a,src,why,id);save()};
+/* every order is copied into the permanent history */
+const _ord=order;order=function(){const n=S.orders.length;_ord();if(S.orders.length>n){chk();V.cur.orders++;snap(S.orders[0]);save();updBal();if(VIEW=='orders')go('orders')}};
+/* once the catalog is loaded, orders already on this device are copied into the history too */
+const _fx=fixOrders;fixOrders=function(){_fx();S.orders.forEach(o=>snap(o));save();updBal()};
+
+stats=function(){const e=$('#stats');if(!e)return;const c=(l,v,k='')=>`<span class="sc2 ${k}"><small>${T(l)}</small><b>${v}</b></span>`;
+ e.innerHTML=c('SESSION EARNED','+'+money(V.cur.earned),'big')+c('LIFETIME EARNED','+'+money(S.life.earned),'big')+c('BALANCE','+'+money(S.bal||0))+c('ORDERS',Math.max(V.hist.length,S.orders.length))+c('PRODUCTS',ALL().length+(S.extra.length?` <small>(${S.extra.length} ${T('AI-added')})</small>`:''));e.onclick=()=>go('orders')};
+
+const fdt=t=>new Date(t).toLocaleString(LOC(),{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+function histH(){const sr=[V.cur,...V.sess].map((s,i)=>`<div class="er"><span>${i?'':'● '+T('This session')+' · '}${esc(fdt(s.t0))} · ${s.orders||0} ${T('ORDERS').toLowerCase()}</span><b>+${money(s.earned||0)}</b></div>`).join('');
+ const tp=V.hist.reduce((a,h)=>a+h.net,0),te=V.hist.reduce((a,h)=>a+h.earn,0);
+ const or=V.hist.map(h=>`<div class="er"><span><b style="color:var(--ink)">${esc(fdt(h.t))}</b> · #${esc(h.id)}<br><small style="color:#4B5751">${esc(h.items.map(x=>x.q+'× '+x.b+' '+x.n).join('; ').slice(0,150))}</small></span><b>${money(h.net)}<br><small style="color:var(--emd)">+${money(h.earn)}</small></b></div>`).join('');
+ return `<div class="pnl" id="histp"><h2>${T('Sessions')}</h2><div class="el">${sr}</div><div class="er tt2"><span>${T('LIFETIME EARNED')}</span><b>+${money(S.life.earned)}</b></div>
+ <h2 style="margin-top:16px">${T('Order history (saved permanently)')}</h2><div class="el">${or||`<div class="er"><span>${T('No orders yet.')}</span></div>`}</div>
+ ${V.hist.length?`<div class="er st"><span>${T('Total paid')} · ${V.hist.length} ${T('ORDERS').toLowerCase()}</span><b>${money(tp)}</b></div><div class="er st"><span>${T('Total earned')}</span><b>+${money(te)}</b></div>`:''}
+ <div style="margin-top:10px"><button class="btn" onclick="dvExport()">⬇ ${T('Export backup')}</button> <button class="btn btn2" onclick="document.getElementById('dvf').click()">⬆ ${T('Import backup')}</button><input id="dvf" type="file" accept=".json,application/json" hidden onchange="dvImport(this)"></div></div>`}
+const _eh=earnH;earnH=function(){return _eh()+histH()};
+
+window.dvExport=()=>{save();const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({app:'DiviD',v:1,vault:V,bal:S.bal||0,by:S.by||{},life:S.life.earned})],{type:'application/json'}));a.download='divid-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click()};
+window.dvImport=inp=>{const f=inp.files&&inp.files[0];if(!f)return;f.text().then(t=>{const j=JSON.parse(t);if(j.app!='DiviD')throw 0;const o=j.vault||{};o.life=Math.max(+o.life||0,+j.life||0);merge({...o,cur:null});S.bal=Math.max(S.bal||0,+j.bal||0);save();updBal();toast(T('Backup restored'));go('orders')}).catch(()=>toast(T('Invalid backup file')));inp.value=''};
+
+/* keep saving: on a timer, when the tab hides or closes, and when another tab changes the vault */
+addEventListener('pagehide',save);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save();else{chk();updBal()}});
+setInterval(()=>{if(!document.hidden){chk();save()}},15000);
+addEventListener('storage',e=>{if(e.key!=VK||!e.newValue)return;try{merge(JSON.parse(e.newValue));updBal()}catch(x){}});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+save();updBal();
 })();
 </script></body></html>
