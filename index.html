@@ -260,7 +260,7 @@ async function loadCatalog(){let j=null;try{const r=await fetch('products.json?v
  {const mp={};S.extra.forEach(p=>{if(p.id<100000){const n=Math.max(99999,...S.extra.map(x=>x.id))+1;mp[p.id]=n;p.id=n}});if(Object.keys(mp).length){const c={};Object.entries(S.cart).forEach(([k,v])=>c[mp[k]??k]=v);S.cart=c;S.orders.forEach(o=>o.items=o.items.map(([i,q])=>[mp[i]??i,q]));S.viewed=(S.viewed||[]).map(i=>mp[i]??i);put('dv1',S)}}
  return true}
 /* Persistencia: localStorage + copia de respaldo en window.name (sobrevive a recargas aunque el navegador/iframe bloquee el almacenamiento) */
-const WN=(()=>{try{const o=JSON.parse(window.name);return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch(e){return{}}})(),MIRROR={ku1:1,'dv-lang':1,'dv-vault':1};
+const WN=(()=>{try{const o=JSON.parse(window.name);return o&&typeof o==='object'&&!Array.isArray(o)?o:{}}catch(e){return{}}})(),MIRROR={ku1:1,'dv-lang':1,'dv-vault':1,'dv1':1,'dv-memory':1,'dv-chat':1};
 const load=(k,d)=>{let r=null;try{r=localStorage.getItem(k)}catch(e){}if(r==null&&MIRROR[k]&&WN[k]!=null)r=WN[k];try{return JSON.parse(r)||d}catch(e){return d}},
 put=(k,v)=>{const s=JSON.stringify(v);if(MIRROR[k]){WN[k]=s;try{window.name=JSON.stringify(WN)}catch(e){}}
  try{localStorage.setItem(k,s)}catch(e){try{['dv-img','dv-media','dv-ads','dv-seen','dv-chat','dv-cat'].forEach(x=>{if(x!=k)localStorage.removeItem(x)});localStorage.setItem(k,s)}catch(e2){}}};
@@ -743,7 +743,7 @@ save();updBal();
 /* ---- DiviD memory: remembers every interaction in this browser and shows it on the next visit ---- */
 (()=>{
 const MK='dv-memory',MAX=300;
-Object.assign(ES,{'Your activity':'Tu actividad','Welcome back!':'¡Hola de nuevo!','Last visit':'Última visita','Pick up where you left off':'Sigue donde lo dejaste','See my activity':'Ver mi actividad','in your cart':'en tu cesta','Balance':'Saldo','Last viewed':'Último que viste','Everything is saved in this browser.':'Todo queda guardado en este navegador.','All activity':'Todo','Earnings':'Ganancias','Shopping':'Compras','Browsing':'Navegación','Chats':'Chats','Clear activity list':'Vaciar la lista de actividad','Your balance and orders stay saved.':'Tu saldo y tus pedidos siguen guardados.','Your actions will appear here.':'Aquí aparecerán tus acciones.','Viewed':'Has visto','Added to cart':'Añadido a la cesta','Cart updated':'Cesta actualizada','Order placed':'Pedido realizado','Claimed & tested':'Reclamado y probado','5s attention verified':'Atención de 5 s verificada','Liked':'Te ha gustado','Played':'Has reproducido','Searched':'Has buscado','Explored':'Has explorado','Asked':'Has preguntado','Receipt viewed':'Ticket consultado','Reviews opened':'Opiniones generadas','Account updated':'Cuenta actualizada','Reward claimed':'Recompensa reclamada','Visits':'Visitas','Sponsor ads verified':'Anuncios verificados','Items claimed':'Artículos reclamados','Likes':'Me gusta'});
+Object.assign(ES,{'You are back where you left off.':'Estás donde lo dejaste.','Go to home':'Ir al inicio','Saved in this window only. Open the page in your regular browser to keep it for next time.':'Guardado solo en esta ventana. Abre la página en tu navegador habitual para conservarlo la próxima vez.','Your activity':'Tu actividad','Welcome back!':'¡Hola de nuevo!','Last visit':'Última visita','Pick up where you left off':'Sigue donde lo dejaste','See my activity':'Ver mi actividad','in your cart':'en tu cesta','Balance':'Saldo','Last viewed':'Último que viste','Everything is saved in this browser.':'Todo queda guardado en este navegador.','All activity':'Todo','Earnings':'Ganancias','Shopping':'Compras','Browsing':'Navegación','Chats':'Chats','Clear activity list':'Vaciar la lista de actividad','Your balance and orders stay saved.':'Tu saldo y tus pedidos siguen guardados.','Your actions will appear here.':'Aquí aparecerán tus acciones.','Viewed':'Has visto','Added to cart':'Añadido a la cesta','Cart updated':'Cesta actualizada','Order placed':'Pedido realizado','Claimed & tested':'Reclamado y probado','5s attention verified':'Atención de 5 s verificada','Liked':'Te ha gustado','Played':'Has reproducido','Searched':'Has buscado','Explored':'Has explorado','Asked':'Has preguntado','Receipt viewed':'Ticket consultado','Reviews opened':'Opiniones generadas','Account updated':'Cuenta actualizada','Reward claimed':'Recompensa reclamada','Visits':'Visitas','Sponsor ads verified':'Anuncios verificados','Items claimed':'Artículos reclamados','Likes':'Me gusta'});
 
 const old=load(MK,null),M=Object.assign({v:1,visits:0,last:0,ui:null,ads:[],likes:[],chat:[],log:[],snap:null},old||{});
 const prev=M.ui&&JSON.parse(JSON.stringify(M.ui)),prevLast=M.last;
@@ -762,19 +762,26 @@ M.ads.forEach(n=>CLM.add(n));
 /* 4. Auditor chat comes back */
 if(M.chat.length)LOG.unshift(...M.chat.slice(-30));
 
-let ready=false;
+let ready=false,cur=null,quiet=false;
+const KEEPS=(()=>{try{localStorage.setItem('dv-test','1');localStorage.removeItem('dv-test');return true}catch(e){return false}})();
+const note0=()=>T(KEEPS?'Everything is saved in this browser.':'Saved in this window only. Open the page in your regular browser to keep it for next time.');
+history.scrollRestoration='manual';
 function save(){M.last=Date.now();const s={catv:S.catv};SNAP.forEach(k=>s[k]=S[k]);if(s.led)s.led=s.led.slice(-200);if(s.orders)s.orders=s.orders.slice(0,100);
  if(S.catv!=null)M.snap=s;
- if(ready)M.ui={view:VIEW,cat:CAT,q:Q,f:{...F,br:[...F.br]},tid:TID,y:Math.round(scrollY)};
+ if(ready)M.ui={view:VIEW,cat:CAT,q:Q,f:{...F,br:[...F.br]},tid:TID,y:Math.round(scrollY),cs:$('#cs').classList.contains('on'),p:$('#ov').classList.contains('on')?cur:null,ci:$('#ci').value,say:$('#say')?.value??M.ui?.say??''};
  put(MK,M)}
-function note(k,x,a,id){const t=Date.now(),h=M.log[0];if(h&&h.k==k&&h.x==x&&t-h.t<60000&&!a){h.t=t;h.n=(h.n||1)+1}else M.log.unshift({t,k,x:String(x||'').slice(0,90),a,id});M.log.length=Math.min(M.log.length,MAX);save()}
+function note(k,x,a,id){if(quiet)return;const t=Date.now(),h=M.log[0];if(h&&h.k==k&&h.x==x&&t-h.t<60000&&!a){h.t=t;h.n=(h.n||1)+1}else M.log.unshift({t,k,x:String(x||'').slice(0,90),a,id});M.log.length=Math.min(M.log.length,MAX);save()}
 const nm=id=>{const p=find(id);return p?p.b+' '+p.n:''};
 /* run the original function, then record what happened */
 const after=(fn,f)=>function(...a){const r=fn.apply(this,a);try{f(...a)}catch(e){}return r};
 
 add=after(add,(id,q=1)=>note('cart',nm(id),0,id));
 qty=after(qty,id=>note('qty',nm(id),0,id));
-openP=after(openP,id=>note('view',nm(id),0,+id));
+openP=after(openP,id=>{cur=+id;note('view',nm(id),0,+id);save()});
+receipt=after(receipt,()=>{cur=null});
+closeP=after(closeP,()=>save());
+toggleCS=after(toggleCS,()=>save());
+document.addEventListener('input',e=>{if(e.target.matches('#ci,#say'))save()});
 earn=after(earn,(a,src,why,id)=>{if(src=='spon'){if(!M.ads.includes(why))M.ads.push(why);note('ad',why,a)}else note(src=='item'?'claim':'reward',why,a,id)});
 {const _o=order;order=function(){const n=S.orders.length;_o();if(S.orders.length>n){const o=S.orders[0];note('order','#'+o.id+' · '+o.items.map(([i,q])=>q+'× '+nm(i)).join('; '),0)}}}
 receipt=after(receipt,id=>note('receipt','#'+id));
@@ -799,7 +806,7 @@ let tab='';
 const when=t=>new Date(t).toLocaleString(LOC(),{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
 function actH(){const L=M.log.filter(x=>!tab||KIND[x.k]?.[2]==tab).slice(0,100),chip=(k,t)=>`<button type="button" class="chip ${tab==k?'on':''}" aria-pressed="${tab==k}" onclick="dvTab('${k}')">${T(t)}</button>`,
  stat=(l,v)=>`<div class="er st"><span>${T(l)}</span><b>${v}</b></div>`;
- return `<div class="pnl" id="actp"><h2>${T('Your activity')}</h2><p style="margin:0 0 8px;font-size:12px;color:#565959">${T('Everything is saved in this browser.')}</p>
+ return `<div class="pnl" id="actp"><h2>${T('Your activity')}</h2><p style="margin:0 0 8px;font-size:12px;color:#565959">${note0()}</p>
  ${stat('Visits',M.visits)}${stat('Items claimed',Object.keys(S.cl||{}).length)}${stat('Sponsor ads verified',M.ads.length)}${stat('Likes',M.likes.length)}
  <div class="chips" style="margin-top:10px">${chip('','All activity')}${chip('e','Earnings')}${chip('s','Shopping')}${chip('b','Browsing')}${chip('c','Chats')}</div>
  <div class="el" id="actl">${L.map(x=>{const k=KIND[x.k]||['•',x.k],op=x.id!=null&&find(x.id)?` style="cursor:pointer" onclick="openP(${+x.id})"`:'';return `<div class="er"${op}><span>${k[0]} <b style="color:var(--ink)">${T(k[1])}</b>${x.n>1?' ×'+x.n:''}<br><small style="color:#4B5751">${esc(x.x)}</small></span><b>${x.a?'+'+money(x.a):''}<br><small style="font-weight:400;color:#565959">${esc(when(x.t))}</small></b></div>`}).join('')||`<div class="er"><span>${T('Your actions will appear here.')}</span></div>`}</div>
@@ -813,19 +820,27 @@ window.dvClear=()=>{M.log=[];M.chat=[];save();redraw()};
 
 setLang=after(setLang,()=>$('#dvw')?.remove());
 
-/* ---- Welcome back card, once per new session ---- */
-function welcome(){let shown;try{shown=sessionStorage.getItem('dv-hi');sessionStorage.setItem('dv-hi','1')}catch(e){}
- if(shown)return;M.visits++;save();if(!old||!prevLast)return;
- const v=(S.viewed||[]).map(find).find(Boolean),n=cnt(),d=document.createElement('div');d.id='dvw';d.setAttribute('role','status');
+/* ---- On every load: put the visitor back where they were, then say so ---- */
+function restore(){const u=prev;if(!u||new URLSearchParams(location.search).has('p'))return;quiet=true;
+ CAT=CATS().includes(u.cat)?u.cat:'All';Q=u.q||'';$('#q').value=Q;F={...F,...u.f};TID=u.tid||'';KEEP=1;
+ go(['shop','cart','orders','track'].includes(u.view)?u.view:'shop');
+ if(u.cs){toggleCS(true);$('#ci').value=u.ci||''}
+ if(u.say&&$('#say'))$('#say').value=u.say;
+ if(u.p!=null&&find(u.p))openP(u.p);
+ quiet=false;setTimeout(()=>scrollTo(0,u.y||0),200)}
+function welcome(){let seen;try{seen=sessionStorage.getItem('dv-hi');sessionStorage.setItem('dv-hi','1')}catch(e){}
+ if(!seen)M.visits++;if(!old||!prevLast)return;
+ const d=document.createElement('div');d.id='dvw';d.setAttribute('role','status');
  d.style.cssText='position:fixed;left:12px;right:12px;bottom:76px;max-width:360px;margin:auto;z-index:60;background:#fff;color:#0B0F0D;border:2px solid #00A86B;border-radius:14px;padding:14px 16px;box-shadow:0 12px 32px rgba(0,0,0,.22);font-size:14px';
- d.innerHTML=`<button type="button" aria-label="${T('Close')}" style="float:right;border:0;background:none;font-size:20px;cursor:pointer">×</button><b style="font-size:17px">${T('Welcome back!')}</b><div style="font-size:12px;color:#565959">${T('Last visit')}: ${esc(when(prevLast))}</div><div style="margin:8px 0">${T('Balance')} <b>+${money(S.bal||0)}</b> · <b>${n}</b> ${T('in your cart')}${v?`<br>${T('Last viewed')}: ${esc((v.b+' '+v.n).slice(0,60))}`:''}</div>${prev?`<button type="button" class="btn btn2">${T('Pick up where you left off')}</button> `:''}<button type="button" class="btn">${T('See my activity')}</button>`;
+ d.innerHTML=`<button type="button" aria-label="${T('Close')}" style="float:right;border:0;background:none;font-size:20px;cursor:pointer">×</button><b style="font-size:17px">${T('Welcome back!')}</b><div style="font-size:12px;color:#565959">${T('Last visit')}: ${esc(when(prevLast))}</div><div style="margin:8px 0">${T('You are back where you left off.')}<br>${T('Balance')} <b>+${money(S.bal||0)}</b> · <b>${cnt()}</b> ${T('in your cart')}<br><small style="color:#565959">${note0()}</small></div><button type="button" class="btn">${T('See my activity')}</button> <button type="button" class="btn btn2">${T('Go to home')}</button>`;
  document.body.appendChild(d);
- const [x,...b]=d.querySelectorAll('button');x.onclick=()=>d.remove();
- b[b.length-1].onclick=()=>{d.remove();go('orders');setTimeout(()=>$('#actp')?.scrollIntoView({behavior:'smooth'}),80)};
- if(prev)b[0].onclick=()=>{d.remove();CAT=CATS().includes(prev.cat)?prev.cat:'All';Q=prev.q||'';$('#q').value=Q;F={...F,...prev.f};TID=prev.tid||'';KEEP=1;go(['shop','cart','orders','track'].includes(prev.view)?prev.view:'shop');setTimeout(()=>scrollTo(0,prev.y||0),150)}}
+ const [x,see,home]=d.querySelectorAll('button'),shut=()=>{d.remove()};x.onclick=shut;
+ see.onclick=()=>{shut();closeP();go('orders');setTimeout(()=>$('#actp')?.scrollIntoView({behavior:'smooth'}),250)};
+ home.onclick=()=>{shut();closeP();CAT='All';Q='';$('#q').value='';clrF();scrollTo(0,0)};
+ setTimeout(shut,9000)}
 
-/* wait for the catalog, then start tracking the position and greet */
-const w=setInterval(()=>{if(!P.length)return;clearInterval(w);welcome();ready=true;go=after(go,()=>save())},100);
+/* wait for the catalog, restore, then start tracking */
+const w=setInterval(()=>{if(!P.length)return;clearInterval(w);go=after(go,()=>save());try{restore()}catch(e){quiet=false}welcome();ready=true;if(prev)M.ui.y=prev.y;put(MK,M)},50);
 addEventListener('scroll',()=>{clearTimeout(save.t);save.t=setTimeout(save,500)},{passive:true});
 addEventListener('pagehide',save);document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
 addEventListener('storage',e=>{if(e.key!=MK||!e.newValue||!document.hidden)return;try{Object.assign(M,JSON.parse(e.newValue))}catch(x){}});
